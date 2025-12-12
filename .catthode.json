@@ -1,0 +1,5 @@
+{
+  "name": "Powerlevel10k",
+  "icon": "fa-solid fa-bolt",
+  "description": "Zsh theme configuration for the popular P10k prompt."
+}
